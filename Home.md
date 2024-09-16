@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=40&duration=2000&pause=2000&color=9F0FFF&center=true&vCenter=true&width=950&height=60&lines=Aurora+Bot;Wiki+%2F+Documentations;.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=40&duration=2000&pause=2000&color=9F0FFF&center=true&vCenter=true&width=1000&height=60&lines=Aurora+Bot;Wiki+%2F+Documentations;.)](https://git.io/typing-svg)
 
 
 
